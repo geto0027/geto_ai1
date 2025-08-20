@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2025-08-16",
+    "home": "Arsenal",
+    "away": "Man Utd",
+    "probs": {"home": 0.62, "draw": 0.22, "away": 0.16},
+    "totals": {"O2_5": 0.61, "U2_5": 0.39, "O3_5": 0.43, "U3_5": 0.57},
+    "team_totals": {"home": {"O1_5": 0.66}, "away": {"O0_5": 0.59}},
+    "btts": 0.55,
+    "official_candidates": [
+      {"sport": "soccer", "market": "ML", "selection": "Arsenal", "odds": "-120", "prob": 0.62},
+      {"sport": "soccer", "market": "Totals", "selection": "Over 2.5", "odds": "-110", "prob": 0.61}
+    ]
+  },
+  {
+    "date": "2025-08-16",
+    "home": "Chelsea",
+    "away": "Burnley",
+    "probs": {"home": 0.58, "draw": 0.25, "away": 0.17},
+    "totals": {"O2_5": 0.57, "U2_5": 0.43},
+    "btts": 0.50,
+    "official_candidates": [
+      {"sport": "soccer", "market": "ML", "selection": "Chelsea", "odds": "-140", "prob": 0.58}
+    ]
+  }
+]
